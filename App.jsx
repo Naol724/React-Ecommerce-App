@@ -1,6 +1,6 @@
 import React from 'react';
 import './App.css';
-import Routing from './Router'; // Make sure the file is named Router.jsx
+import Routing from './Router'; 
 
 function App() {
   return (
